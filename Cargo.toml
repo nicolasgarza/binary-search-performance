@@ -1,0 +1,16 @@
+[package]
+name = "bsearch-perf"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "standard"
+path = "src/standard.rs"
+
+[[bin]]
+name = "branchless"
+path = "src/branchless.rs"
+
+[[bin]]
+name = "eytzinger"
+path = "src/eytzinger.rs"
